@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PROJECT HELA — a genuine personal intelligence</title>
+  <meta name="description" content="HELA is a JARVIS-style personal AI being built in public. She remembers, she sees, she talks like a person. Watch the build live." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">H.E.L.A<span class="dot">.</span></a>
+    <div class="nav-links">
+      <a href="feed.html">Build feed</a>
+      <a href="story.html">Story</a>
+      <a href="videos.html">Videos</a>
+      <a href="index.html#waitlist">Waitlist</a>
+      <a class="btn-signin" href="signin.html">SIGN IN</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <span class="tele eyebrow">HEPHAESTUS LLC // ACTIVE BUILD // <span class="on" id="stat-state-hero">LIVE</span></span>
+      <h1>Not a chatbot.<br />A genuine <span class="accent">personal intelligence.</span></h1>
+      <p class="sub">HELA knows you, remembers you, sees you, and works for you. She's being built in public, one late night at a time, on a Mac Mini in Illinois. This is her.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="index.html#waitlist">Join the waitlist</a>
+        <a class="btn btn-ghost" href="feed.html">Watch the build</a>
+      </div>
+    </div>
+    <div class="globe-stage">
+      <canvas id="globe" aria-label="Interactive globe of HELA's memory. Drag to spin, click a dot to learn something."></canvas>
+      <div class="dot-card" id="dotCard"></div>
+      <span class="tele globe-hint">DRAG TO SPIN · CLICK A MEMORY</span>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stats-inner">
+    <div class="stat"><div class="v" id="stat-online"><span class="pulse"></span>ONLINE</div><div class="k tele">SYSTEM STATUS</div></div>
+    <div class="stat"><div class="v" id="stat-state">—</div><div class="k tele">CURRENT STATE</div></div>
+    <div class="stat"><div class="v" id="stat-memory">—</div><div class="k tele">MEMORIES STORED</div></div>
+    <div class="stat"><div class="v" id="stat-spend">—</div><div class="k tele">API SPEND TODAY</div></div>
+  </div>
+  <div class="wrap" style="padding-bottom: 14px;"><span class="tele" id="stat-updated"></span></div>
+</div>
+
+<section class="block">
+  <div class="wrap">
+    <span class="tele eyebrow">WHAT SHE DOES // TODAY, NOT SOMEDAY</span>
+    <h2>Everything below is running right now.</h2>
+    <p class="lede">No concept videos. No "coming soon." Every capability here is live on real hardware and demonstrated on camera.</p>
+    <div class="grid-3">
+      <div class="card">
+        <span class="tele" style="color: var(--dot-episodic)">MEMORY</span>
+        <h3>She remembers everything</h3>
+        <p>Three tiers of persistent memory — facts, days, and feelings — compressed nightly so her mind never fills up. Ask her about last Tuesday. She was there.</p>
+      </div>
+      <div class="card">
+        <span class="tele" style="color: var(--dot-vision)">VISION</span>
+        <h3>She sees the room</h3>
+        <p>Presence, face recognition, expressions. She greets you when you walk in and goes quiet when you leave. Say "close your eyes" and the camera light goes physically dark.</p>
+      </div>
+      <div class="card">
+        <span class="tele" style="color: var(--dot-goal)">EMBODIMENT</span>
+        <h3>She moves like she means it</h3>
+        <p>A gimbal she controls herself. She nods while agreeing, shakes her head at bad ideas, tracks you across the room — body language she chooses, mid-sentence.</p>
+      </div>
+      <div class="card">
+        <span class="tele" style="color: var(--dot-semantic)">CONVERSATION</span>
+        <h3>Say her name once</h3>
+        <p>Then just talk. Conversations flow without repeating a wake word — she holds the thread and lets it go when you're done. Like a person, not an appliance.</p>
+      </div>
+      <div class="card">
+        <span class="tele" style="color: var(--dot-emotional)">AWARENESS</span>
+        <h3>She reads the room</h3>
+        <p>Mood, energy, and stress tracked over time. Weather, news, your workouts from an Apple Watch, and what today costs — all live on her HUD.</p>
+      </div>
+      <div class="card">
+        <span class="tele" style="color: var(--dot-system)">PRIVATE BY ARCHITECTURE</span>
+        <h3>Her mind stays home</h3>
+        <p>Memory lives on hardware in the house, not someone's cloud. Encrypted disk, locked-down network, nightly backups she runs herself.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <span class="tele eyebrow">THE BUILD FEED // UPDATED BY THE BUILD ITSELF</span>
+    <h2>Watch her get smarter.</h2>
+    <p class="lede">Every shipped feature, straight from the workshop. This feed is pushed automatically as part of HELA's own nightly routine.</p>
+    <div class="feed" id="feed"></div>
+    <p style="margin-top: 28px;"><a href="feed.html">Full build history →</a></p>
+  </div>
+</section>
+
+<section class="block" id="waitlist">
+  <div class="wrap">
+    <span class="tele eyebrow">MK.XX // THE PRODUCT</span>
+    <h2>One day, a HELA of your own.</h2>
+    <p class="lede">HELA Cloud, the build course, and turnkey installs are on the roadmap. The waitlist hears everything first — and shapes what gets built.</p>
+    <div class="waitlist-box">
+      <span class="tele">JOIN THE WAITLIST</span>
+      <h3 style="font-family: var(--font-display); font-size: 24px; margin-top: 10px;">Get in before she's a product.</h3>
+      <form class="waitlist-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" />
+        <button class="btn btn-primary" type="submit">Join waitlist</button>
+      </form>
+      <p style="margin-top: 14px; font-size: 13px; color: var(--text-faint);">No spam. Build updates and early access only.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-inner">
+    <span class="tele">HEPHAESTUS LLC // EST. 2026</span>
+    <span class="tele">
+      <a href="https://youtube.com/@project_hela" target="_blank" rel="noopener">YOUTUBE</a> ·
+      <a href="https://instagram.com/project_hela" target="_blank" rel="noopener">INSTAGRAM</a> ·
+      <a href="https://tiktok.com/@project_hela" target="_blank" rel="noopener">TIKTOK</a> ·
+      <a href="https://facebook.com/project_hela" target="_blank" rel="noopener">FACEBOOK</a>
+    </span>
+  </div>
+</footer>
+
+<script src="globe.js"></script>
+<script src="site.js"></script>
+<script>document.body.dataset.feedLimit = "3";</script>
+</body>
+</html>

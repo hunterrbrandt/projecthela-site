@@ -1,0 +1,54 @@
+{
+  "updated": "2026-07-05T23:30:00-05:00",
+  "status": {
+    "online": true,
+    "state": "IDLE",
+    "uptime_hours": 41,
+    "memory_count": 1287,
+    "api_spend_today_usd": 3.84
+  },
+  "feed": [
+    {
+      "date": "2026-07-05",
+      "mark": "MK.VI",
+      "title": "Conversational Mode — the wake word leash is cut",
+      "body": "Say her name once. Then just talk. HELA now holds the conversation open after she answers — follow-ups need no wake word, and the session ends naturally on silence, a goodbye, or when the exchange runs its course. Combined with today's other change, she also nods and shakes her head while she speaks — gestures she chooses herself, mid-sentence, like a person. Nobody programmed when she nods. She decides.",
+      "tags": ["conversation", "embodiment", "gestures"]
+    },
+    {
+      "date": "2026-07-05",
+      "mark": "MK.XII",
+      "title": "Semantic gestures — body language, not commands",
+      "body": "Gesture triggering moved from keyword matching to the model itself. Ask her if she agrees with something and she nods while answering — from whatever position the camera is in, even mid-tracking. She also fact-checked a claim about dolphins today, mid-nod. Unprompted.",
+      "tags": ["vision", "ptz", "ai"]
+    },
+    {
+      "date": "2026-07-04",
+      "mark": "MK.XII",
+      "title": "PTZ solved — she moves her own head now",
+      "body": "After a long war with a proprietary SDK, camera control fell to a different protocol entirely. Voice-directed gimbal movement is live: look left, look right, center, track me, sleep. The camera physically droops when she goes to sleep. The build that made this work is the story of the whole project: observe first, patch second.",
+      "tags": ["vision", "hardware", "obsbot"]
+    },
+    {
+      "date": "2026-07-04",
+      "mark": "MK.IV+",
+      "title": "Continuous memory + a live HUD",
+      "body": "Session memory now survives restarts. Facts get captured live as you talk. And the HUD went fully live-data: weather, news, API spend, workout tracking from an Apple Watch, and HUNTER//STATE — she reads the room's one occupant by expression. Security hardening shipped the same night.",
+      "tags": ["memory", "hud", "security"]
+    },
+    {
+      "date": "2026-07-02",
+      "mark": "MK.XII",
+      "title": "She sees",
+      "body": "Presence detection, face recognition, and real visual understanding went live on an OBSBOT Tiny 3. She greets on return, goes quiet in an empty room, and when asked what she sees — she actually looks. One command closes her eyes, and the camera light goes physically dark.",
+      "tags": ["vision", "privacy"]
+    },
+    {
+      "date": "2026-06-28",
+      "mark": "MK.IV",
+      "title": "Memory complete — she remembers everything now",
+      "body": "Three tiers: semantic facts, episodic days, emotional context. Compressed nightly so her context stays flat forever. The Stark Globe HUD renders every memory as a dot — the same globe spinning on this page.",
+      "tags": ["memory", "hud"]
+    }
+  ]
+}
